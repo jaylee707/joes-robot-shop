@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "Friendly Head",
+    "description": "A friendly robot head cleans efficiently.",
+    "price": 299.99,
+    "discount": 0.2,
+    "imageName": "head-friendly.png",
+    "category": "Heads"
+  },
+  {
+    "id": 2,
+    "name": "Dual Claw Arm",
+    "description": "Dual claw for elderly companionship and assistance.",
+    "price": 1200.00,
+    "discount": 0,
+    "imageName": "arm-dual-claw.png",
+    "category": "Arms"
+  },
+  {
+    "id": 3,
+    "name": "Spring Base",
+    "description": "Heavy-duty roket base for precision and reliability.",
+    "price": 5500.00,
+    "discount": 0,
+    "imageName": "base-spring.png",
+    "category": "Base"
+  },
+  {
+    "id": 4,
+    "name": "Complete Robot Set",
+    "description": "Complete robot set for easy use.",
+    "price": 45000.00,
+    "discount": 0.4,
+    "imageName": "robot.png",
+    "category": "CompleteSet"
+  }
+]
